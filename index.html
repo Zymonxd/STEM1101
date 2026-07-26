@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>STEM 1101</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<div id="login">
+
+<div class="loginBox">
+
+<h1>🎮 STEM 1101</h1>
+
+<p class="question">
+
+Anong section ang may bitaw?
+
+</p>
+
+<input
+id="answer"
+placeholder="Type your answer">
+
+<button onclick="checkAnswer()">
+
+ENTER
+
+</button>
+
+<p id="wrong"></p>
+
+</div>
+
+</div>
+
+<div id="game">
+
+<header>
+
+<h1>
+
+STEM 1101 GALLERY
+
+</h1>
+
+</header>
+
+<div class="gallery">
+
+<button id="left" onclick="previousSlide()">
+
+◀
+
+</button>
+
+<div class="photoBox">
+
+<img
+id="photo"
+src="1.png">
+
+<h2 id="number">
+
+Student 1
+
+</h2>
+
+</div>
+
+<button id="right" onclick="nextSlide()">
+
+▶
+
+</button>
+
+</div>
+
+<footer>
+
+<p>
+
+33 Students
+
+</p>
+
+</footer>
+
+</div>
+
+<div id="popupContainer"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
